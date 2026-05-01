@@ -1,0 +1,2 @@
+# SGS-STUDENT-GRADING-SYSTEM
+Student details
